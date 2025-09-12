@@ -26,6 +26,12 @@ include(":core:ui")
 include(":core:domain")
 include(":core:data")
 
+include(":features:home:ui")
+
+include(":features:auth:ui")
+include(":features:auth:domain")
+include(":features:auth:data")
+
 include(":features:characters:ui")
 include(":features:characters:domain")
 include(":features:characters:data")

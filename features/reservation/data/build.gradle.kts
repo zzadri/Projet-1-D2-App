@@ -27,5 +27,5 @@ android {
 }
 
 dependencies {
-
+    implementation(project(":features:reservation:domain"))
 }

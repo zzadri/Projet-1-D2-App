@@ -42,5 +42,8 @@ dependencies {
 
     implementation(libs.bundles.compose.ui)
 
+    implementation(project(":features:auth:ui"))
+    implementation(project(":features:home:ui"))
+
     debugImplementation(libs.androidx.compose.ui.tooling)
 }

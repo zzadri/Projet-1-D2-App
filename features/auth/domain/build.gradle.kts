@@ -4,28 +4,18 @@ plugins {
 }
 
 android {
-    namespace = "com.example.projet1diiage.features.characters.domain"
+    namespace = "com.example.projet1diiage.auth.domain"
     compileSdk = 36
 
     defaultConfig {
         minSdk = 29
         targetSdk = 36
     }
-
-    buildTypes {
-        release {
-            isMinifyEnabled = false
-        }
-    }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
     }
-    kotlinOptions {
-        jvmTarget = "11"
-    }
+    kotlinOptions { jvmTarget = "11" }
 }
 
-dependencies {
-
-}
+dependencies { }

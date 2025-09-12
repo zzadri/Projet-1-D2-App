@@ -5,29 +5,20 @@ plugins {
 }
 
 android {
-    namespace = "com.example.projet1diiage.features.characters.ui"
+    namespace = "com.example.projet1diiage.auth.ui"
     compileSdk = 36
 
     defaultConfig {
         minSdk = 29
         targetSdk = 36
     }
-
-    buildTypes {
-        release {
-            isMinifyEnabled = false
-        }
-    }
+    buildFeatures { compose = true }
+    composeOptions { kotlinCompilerExtensionVersion = libs.versions.kotlin.get() }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
     }
-    kotlinOptions {
-        jvmTarget = "11"
-    }
-    buildFeatures {
-        compose = true
-    }
+    kotlinOptions { jvmTarget = "11" }
 }
 
 dependencies {
@@ -36,8 +27,13 @@ dependencies {
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.androidx.activity.compose)
-
     implementation(libs.bundles.compose.ui)
+
+    // Dépend du domain (interfaces & use cases) et du data (repo fake local)
+    implementation(project(":features:auth:domain"))
+    implementation(project(":features:auth:data"))
+    implementation(project(":features:home:ui"))
+    implementation("androidx.compose.material:material-icons-extended")
 
     debugImplementation(libs.androidx.compose.ui.tooling)
 }

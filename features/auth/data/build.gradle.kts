@@ -4,28 +4,20 @@ plugins {
 }
 
 android {
-    namespace = "com.example.projet1diiage.features.characters.data"
+    namespace = "com.example.projet1diiage.auth.data"
     compileSdk = 36
 
     defaultConfig {
         minSdk = 29
         targetSdk = 36
     }
-
-    buildTypes {
-        release {
-            isMinifyEnabled = false
-        }
-    }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
     }
-    kotlinOptions {
-        jvmTarget = "11"
-    }
+    kotlinOptions { jvmTarget = "11" }
 }
 
 dependencies {
-
+    implementation(project(":features:auth:domain"))
 }
